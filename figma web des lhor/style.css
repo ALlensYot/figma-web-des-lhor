@@ -1,0 +1,555 @@
+@import "index.css";
+@import "about.css";
+@import "featured.css";
+@import "contact.css";
+
+.final-website {
+  background-color: #ffffff;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+}
+
+.final-website .div {
+  background-color: #ffffff;
+  width: 1440px;
+  height: 3605px;
+  position: relative;
+}
+
+.final-website .featured-project {
+  position: absolute;
+  width: 1440px;
+  height: 918px;
+  top: 1769px;
+  left: 0;
+  background-color: #d7a9a4;
+}
+
+.final-website .text-wrapper {
+  position: absolute;
+  width: 405px;
+  top: 73px;
+  left: 545px;
+  font-family: "Inria Serif-BoldItalic", Helvetica;
+  font-weight: 700;
+  font-style: italic;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .component {
+  left: 302px;
+  position: absolute;
+  width: 374px;
+  height: 251px;
+  top: 533px;
+  border-radius: 15px;
+  border: none;
+  background: linear-gradient(
+    180deg,
+    rgba(29, 58, 137, 1) 0%,
+    rgba(215, 169, 164, 1) 100%
+  );
+}
+
+.final-website .component::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 15px;
+  background: linear-gradient(
+    180deg,
+    rgba(141, 141, 141, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.final-website .text-wrapper-2 {
+  position: absolute;
+  top: 38px;
+  left: 92px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .lorem-ipsum-dolor {
+  position: absolute;
+  width: 322px;
+  top: 90px;
+  left: 25px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .component-2 {
+  left: 751px;
+  position: absolute;
+  width: 374px;
+  height: 251px;
+  top: 533px;
+  border-radius: 15px;
+  border: none;
+  background: linear-gradient(
+    180deg,
+    rgba(29, 58, 137, 1) 0%,
+    rgba(215, 169, 164, 1) 100%
+  );
+}
+
+.final-website .component-2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: 15px;
+  background: linear-gradient(
+    180deg,
+    rgba(141, 141, 141, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.final-website .text-wrapper-3 {
+  position: absolute;
+  top: 34px;
+  left: 92px;
+  font-family: "Inter-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .frame {
+  left: 302px;
+  position: absolute;
+  width: 374px;
+  height: 251px;
+  top: 244px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.final-website .my-portfolio-google {
+  position: absolute;
+  width: 374px;
+  height: 251px;
+  top: 0;
+  left: 0;
+  aspect-ratio: 1.86;
+  object-fit: cover;
+}
+
+.final-website .untitled-page-wrapper {
+  left: 752px;
+  position: absolute;
+  width: 374px;
+  height: 251px;
+  top: 244px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.final-website .untitled-page {
+  position: absolute;
+  width: 374px;
+  height: 246px;
+  top: 0;
+  left: 0;
+  aspect-ratio: 1.86;
+  object-fit: cover;
+}
+
+.final-website .text {
+  position: absolute;
+  top: 644px;
+  left: 726px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.final-website .text-2 {
+  position: absolute;
+  top: 523px;
+  left: 701px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.final-website .contact {
+  position: absolute;
+  width: 1440px;
+  height: 918px;
+  top: 2687px;
+  left: 0;
+  background-color: #d7a9a4;
+}
+
+.final-website .text-wrapper-4 {
+  position: absolute;
+  top: 82px;
+  left: 604px;
+  font-family: "Inria Serif-BoldItalic", Helvetica;
+  font-weight: 700;
+  font-style: italic;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .overlap {
+  position: absolute;
+  width: 450px;
+  height: 61px;
+  top: 220px;
+  left: 275px;
+  background-color: #737373;
+  border-radius: 10px;
+}
+
+.final-website .text-wrapper-5 {
+  position: absolute;
+  top: 15px;
+  left: 23px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .overlap-group {
+  position: absolute;
+  width: 919px;
+  height: 345px;
+  top: 380px;
+  left: 275px;
+  background-color: #737373;
+  border-radius: 10px;
+}
+
+.final-website .div-wrapper {
+  position: absolute;
+  width: 450px;
+  height: 61px;
+  top: 220px;
+  left: 744px;
+  background-color: #737373;
+  border-radius: 10px;
+}
+
+.final-website .text-wrapper-6 {
+  position: absolute;
+  top: 15px;
+  left: 28px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .overlap-2 {
+  position: absolute;
+  width: 450px;
+  height: 61px;
+  top: 300px;
+  left: 744px;
+  background-color: #737373;
+  border-radius: 10px;
+}
+
+.final-website .overlap-3 {
+  position: absolute;
+  width: 450px;
+  height: 61px;
+  top: 300px;
+  left: 275px;
+  background-color: #737373;
+  border-radius: 10px;
+}
+
+.final-website .desktop {
+  position: absolute;
+  width: 1440px;
+  height: 1024px;
+  top: 0;
+  left: 0;
+  background-color: #d7a9a4;
+  overflow: hidden;
+}
+
+.final-website .text-wrapper-7 {
+  position: absolute;
+  top: 64px;
+  left: 123px;
+  font-family: "Sen-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .frame-2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 70px;
+  position: absolute;
+  top: 71px;
+  left: 775px;
+}
+
+.final-website .div-wrapper-2 {
+  position: relative;
+  width: 58px;
+  height: 24px;
+}
+
+.final-website .text-wrapper-8 {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.final-website .featured {
+  position: relative;
+  width: 99px;
+  height: 24px;
+}
+
+.final-website .contact-2 {
+  position: relative;
+  width: 93px;
+  height: 24px;
+}
+
+.final-website .home {
+  position: absolute;
+  width: 1440px;
+  height: 780px;
+  top: 216px;
+  left: 98px;
+}
+
+.final-website .text-wrapper-9 {
+  position: absolute;
+  top: 66px;
+  left: 61px;
+  font-family: "Inria Serif-BoldItalic", Helvetica;
+  font-weight: 700;
+  font-style: italic;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.final-website .text-wrapper-10 {
+  position: absolute;
+  top: 217px;
+  left: 73px;
+  font-family: "Inter-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 32px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .text-wrapper-11 {
+  position: absolute;
+  top: 116px;
+  left: 61px;
+  font-family: "Sen-ExtraBold", Helvetica;
+  font-weight: 800;
+  color: #000000;
+  font-size: 75px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.final-website .i-like-designing {
+  position: absolute;
+  width: 477px;
+  top: 293px;
+  left: 61px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .facebook {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  top: 465px;
+  left: 62px;
+  background-image: url(./img/facebook.svg);
+  background-size: 100% 100%;
+}
+
+.final-website .instagram {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  top: 465px;
+  left: 152px;
+  background-image: url(./img/instagram.svg);
+  background-size: 100% 100%;
+}
+
+.final-website .twitter {
+  position: absolute;
+  width: 35px;
+  height: 35px;
+  top: 466px;
+  left: 245px;
+  background-image: url(./img/twitter.svg);
+  background-size: 100% 100%;
+}
+
+.final-website .element {
+  position: absolute;
+  width: 500px;
+  height: 445px;
+  top: 0;
+  left: 768px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.final-website .about {
+  position: absolute;
+  width: 1440px;
+  height: 745px;
+  top: 1024px;
+  left: 0;
+  background-color: #d7a9a4;
+}
+
+.final-website .name-lhorelyn-wrapper {
+  position: absolute;
+  width: 552px;
+  height: 231px;
+  top: 183px;
+  left: 698px;
+  background-color: #800000;
+  border-radius: 10px;
+}
+
+.final-website .name-lhorelyn {
+  position: absolute;
+  width: 445px;
+  top: 25px;
+  left: 63px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.final-website .img {
+  position: absolute;
+  width: 477px;
+  height: 479px;
+  top: 13px;
+  left: 108px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.final-website .text-wrapper-12 {
+  position: absolute;
+  width: 245px;
+  top: 97px;
+  left: 837px;
+  font-family: "Inria Serif-BoldItalic", Helvetica;
+  font-weight: 700;
+  font-style: italic;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.final-website .overlap-4 {
+  position: absolute;
+  width: 123px;
+  height: 46px;
+  top: 446px;
+  left: 901px;
+  background-color: #737373;
+  border-radius: 15px;
+  border: 1px solid;
+  border-color: #000000;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.final-website .text-wrapper-13 {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+}
